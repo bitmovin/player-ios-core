@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BitmovinPlayerCore",
-            url: "https://cdn.bitmovin.com/player/ios_tvos/3.131.1-rc.1/BitmovinPlayerCore.zip",
-            checksum: "83b0af90b774a0fd590144be2c9dec7d62521d9054318632c05ce5cf7b248218"
+            url: "https://cdn.bitmovin.com/player/ios_tvos/3.131.1/BitmovinPlayerCore.zip",
+            checksum: "e6d5f002c3e0747b1449bfb345061d760d8a16954358db3d5568830bdaa7893b"
         ),
     ]
 )
